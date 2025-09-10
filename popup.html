@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>HNEDatasaver</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin:0; font: 13px system-ui, -apple-system, Segoe UI, Roboto, Arial; min-width: 260px; }
+    .wrap { padding: 12px; }
+    h1 { font-size: 14px; margin: 0 0 8px; }
+    select { width: 100%; padding: 6px 8px; border-radius: 8px; border: 1px solid rgba(0,0,0,.2); }
+    .row { display:flex; align-items:center; gap:8px; margin-top:8px; }
+    .ok { color: #0f766e; font-weight: 600; display:none; }
+    .hint { font-size: 12px; opacity:.75; margin-top:8px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Default YouTube Quality</h1>
+    <select id="quality">
+      <option value="auto">Auto (YouTube decides)</option>
+      <option value="tiny">144p (Ultra saver)</option>
+      <option value="small">240p</option>
+      <option value="medium">360p (Data saver)</option>
+      <option value="large">480p (SD)</option>
+      <option value="hd720">720p (HD)</option>
+      <option value="hd1080">1080p (Full HD)</option>
+      <option value="hd1440">1440p</option>
+      <option value="hd2160">2160p (4K)</option>
+      <option value="highres">4320p (8K)</option>
+    </select>
+    <div class="row"><span id="status" class="ok">Saved</span></div>
+    <div class="hint">Change applies instantly on open YouTube tabs (we re-apply briefly to beat “Auto”).</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
