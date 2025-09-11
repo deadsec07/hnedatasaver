@@ -18,3 +18,7 @@ chrome.storage.sync.get({ preferredQuality: DEFAULT_QUALITY }, (res) => {
 select.addEventListener("change", () => {
   chrome.storage.sync.set({ preferredQuality: select.value }, flashSaved);
 });
+
+// show version in header
+const verEl = document.getElementById("ver");
+if (verEl && chrome?.runtime?.getManifest) verEl.textContent = "v" + chrome.runtime.getManifest().version;
