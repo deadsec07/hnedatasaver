@@ -11,3 +11,6 @@
 # Dist / zips
 dist/
 *.zip
+
+#chrom store related marketing stuff
+chrome_store
