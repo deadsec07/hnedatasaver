@@ -14,3 +14,7 @@ dist/
 
 #chrom store related marketing stuff
 chrome_store
+
+#metadata
+metadata/
+_metadata/

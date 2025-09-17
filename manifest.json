@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "HNEDatasaver — YouTube Default Quality",
-  "version": "1.0.5",
-  "description": "Set a default playback quality on YouTube automatically (data saver or force HD).",
+  "name": "YouTube Datasaver - Default Quality",
+  "version": "1.0.6",
+  "description": "Automatically set YouTube’s default video quality (144p–4K). Lightweight, no tracking, minimal permissions.",
   "permissions": ["storage"],
   "host_permissions": [
     "https://*.youtube.com/*",
