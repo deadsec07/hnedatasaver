@@ -1,12 +1,16 @@
-# HNEDatasaver — YouTube Default Quality (MV3)
+# HNEDatasaver — YouTube Default Quality
 
-Forces a preferred default playback quality on YouTube (e.g., 360p data saver or 1080p HD).
-- Popup to pick quality
-- Badge shows chosen default (360/720/1080/4K/AUTO)
-- Minimal permissions: storage + youtube.com host
+HNEDatasaver is a YouTube quality-control extension by A A Hasnat and HNE Technologies. It forces a preferred default playback quality to support lower data usage or a fixed viewing preference.
+
+Links:
+- GitHub: https://github.com/deadsec07/hnedatasaver
+- Main site: https://hnetechnologies.com/
+- Creator profile: https://deadsec07.github.io/
+
+## Features
+- Preferred default quality from 144p to 4K
+- Small popup for quality selection
+- Minimal permissions and no tracking
 
 ## Load unpacked
-chrome://extensions → Developer mode → Load unpacked → select this folder.
-
-## Pack ZIP
-zip -r dist/hnedatasaver-1.0.2.zip . -x ".git/*" "dist/*"
+`chrome://extensions` → Developer mode → Load unpacked → select this folder.

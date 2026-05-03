@@ -2,8 +2,10 @@
   "manifest_version": 3,
   "name": "YouTube Datasaver - Default Quality",
   "version": "1.0.6",
-  "description": "Automatically set YouTube’s default video quality (144p–4K). Lightweight, no tracking, minimal permissions.",
-  "permissions": ["storage"],
+  "description": "Automatically set YouTube\u2019s default video quality (144p\u20134K). Lightweight, no tracking, minimal permissions.",
+  "permissions": [
+    "storage"
+  ],
   "host_permissions": [
     "https://*.youtube.com/*",
     "https://music.youtube.com/*"
@@ -27,17 +29,23 @@
         "https://*.youtube.com/*",
         "https://music.youtube.com/*"
       ],
-      "js": ["content.js"],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_start"
     }
   ],
   "web_accessible_resources": [
     {
-      "resources": ["injected.js"],
+      "resources": [
+        "injected.js"
+      ],
       "matches": [
         "https://*.youtube.com/*",
         "https://music.youtube.com/*"
       ]
     }
-  ]
+  ],
+  "author": "A A Hasnat / HNE Technologies",
+  "homepage_url": "https://hnetechnologies.com/"
 }
